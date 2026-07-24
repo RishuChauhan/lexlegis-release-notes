@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Release Notes | Lexlegis.ai</title>
+<meta name="description" content="Release notes for Lexlegis.ai by version: new features, improvements and bug fixes across Ask, Interact, Draft, MIRA, Library and Matter Management." />
+<link rel="canonical" href="https://app.lexlegis.ai/release-notes" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="release-notes.css" />
+<link rel="icon" type="image/png" href="assets/favicon-mark.png" />
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="app-sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/favicon-mark.png" alt="" />
+      <span>Lexlegis.ai</span>
+    </div>
+
+    <nav class="nav-group">
+      <div class="nav-group-label">Release Notes</div>
+      <a class="nav-item active" href="#overview"><span class="ic">&#9635;</span> Overview</a>
+    </nav>
+
+    <nav class="nav-group">
+      <div class="nav-group-label">2026</div>
+      <a class="nav-item" data-jump="v2-4-0"><span class="ic">&#10022;</span> v2.4.0 <span class="nav-date">14 Jul</span></a>
+      <a class="nav-item" data-jump="v2-3-0"><span class="ic">&#10022;</span> v2.3.0 <span class="nav-date">10 Jul</span></a>
+      <a class="nav-item" data-jump="v2-2-0"><span class="ic">&#10022;</span> v2.2.0 <span class="nav-date">3 Jul</span></a>
+      <a class="nav-item" data-jump="v2-1-0"><span class="ic">&#10022;</span> v2.1.0 <span class="nav-date">1 Jul</span></a>
+      <a class="nav-item" data-jump="v2-0-0"><span class="ic">&#10022;</span> v2.0.0 <span class="nav-date">28 Jun</span></a>
+      <a class="nav-item" data-jump="v1-9-0"><span class="ic">&#10022;</span> v1.9.0 <span class="nav-date">26 Jun</span></a>
+      <a class="nav-item" data-jump="v1-8-0"><span class="ic">&#10022;</span> v1.8.0 <span class="nav-date">22 Jun</span></a>
+      <a class="nav-item" data-jump="v1-7-0"><span class="ic">&#10022;</span> v1.7.0 <span class="nav-date">10 Jun</span></a>
+      <a class="nav-item" data-jump="v1-6-0"><span class="ic">&#10022;</span> v1.6.0 <span class="nav-date">2 Jun</span></a>
+    </nav>
+
+    <nav class="nav-group">
+      <div class="nav-group-label">Earlier</div>
+      <a class="nav-item" data-jump="earlier"><span class="ic">&#9676;</span> Sep 2025 &ndash; May 2026</a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a href="#subscribe-note">Subscribe to releases</a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="app-main">
+
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <span class="back-link">&lsaquo; Back</span>
+        <span class="topbar-title">Release Notes</span>
+      </div>
+      <div class="topbar-right">
+        <button class="whats-new-btn" type="button" title="You're on the latest">
+          <span class="dot"></span> v2.4.0
+        </button>
+        <a href="#" class="btn-feedback">Feedback</a>
+        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">&#9681;</button>
+        <div class="help-wrap">
+          <button class="icon-btn" id="helpBtn" aria-label="Help">?</button>
+          <div class="help-dropdown" id="helpDropdown">
+            <a href="#"><span class="ic">&#8853;</span> Tour the application</a>
+            <a href="#"><span class="ic">&#9776;</span> Help Guide</a>
+            <hr />
+            <a href="release-notes.html" class="current"><span class="ic">&#10022;</span> Release Notes</a>
+            <a href="#"><span class="ic">&#9993;</span> Feedback / Support</a>
+          </div>
+        </div>
+        <button class="icon-btn" aria-label="Notifications">&#128276;</button>
+        <div class="avatar">RC</div>
+      </div>
+    </header>
+
+    <main class="app-content" id="overview">
+
+      <section class="rn-hero">
+        <div>
+          <div class="rn-hero-eyebrow">&mdash; PRODUCT <span class="dot">&middot;</span> RELEASE NOTES</div>
+          <h1>What shipped, <em>version by version.</em></h1>
+          <p>Every release across Ask, Interact, Draft, MIRA, the Library and Matter Management &mdash; new features, improvements and bug fixes, newest first.</p>
+        </div>
+        <div class="rn-hero-badge">
+          <span class="rn-current-tag"><span class="pulse-dot"></span> Current release</span>
+          <div class="rn-current-version">v2.4.0</div>
+          <span class="rn-current-date">Shipped 14 Jul 2026</span>
+        </div>
+      </section>
+
+      <div class="rn-tabs" id="typeTabs" role="group" aria-label="Filter by type">
+        <button class="rn-tab active" data-filter="all"><span class="tab-dot gold"></span>All updates</button>
+        <button class="rn-tab" data-filter="feat"><span class="tab-dot"></span>New features</button>
+        <button class="rn-tab" data-filter="enhance"><span class="tab-dot"></span>Improvements</button>
+        <button class="rn-tab" data-filter="fix"><span class="tab-dot"></span>Bug fixes</button>
+      </div>
+
+      <div class="rn-stats-grid">
+        <div class="rn-stat-card"><h4>Current version</h4><div class="n">v2.4.0</div><p>Shipped 14 Jul 2026 &middot; MIRA</p></div>
+        <div class="rn-stat-card"><h4>Releases this year</h4><div class="n">17</div><p>Since v1.0.0 in Sep 2025</p></div>
+        <div class="rn-stat-card"><h4>New features</h4><div class="n">24</div><p>Shipped across all modules</p></div>
+        <div class="rn-stat-card"><h4>Improvements</h4><div class="n">15</div><p>Refinements to existing tools</p></div>
+        <div class="rn-stat-card"><h4>Bug fixes</h4><div class="n">19</div><p>Confirmed and shipped fixes</p></div>
+        <div class="rn-stat-card" id="subscribe-note"><h4>Stay current</h4><div class="n">&#9993;</div><p>One email per release, straight from this page.</p></div>
+      </div>
+
+      <div class="rn-toolbar">
+        <div class="rn-search">
+          <span class="ic">&#8981;</span>
+          <input type="search" id="searchInput" placeholder="Search release notes" aria-label="Search release notes" />
+        </div>
+        <div class="rn-modules" id="moduleFilters" role="group" aria-label="Filter by module">
+          <button class="rn-mod-pill active" data-module="all">All modules</button>
+          <button class="rn-mod-pill" data-module="platform">Platform</button>
+          <button class="rn-mod-pill" data-module="ask">Ask</button>
+          <button class="rn-mod-pill" data-module="interact">Interact</button>
+          <button class="rn-mod-pill" data-module="draft">Draft</button>
+          <button class="rn-mod-pill" data-module="library">Library</button>
+          <button class="rn-mod-pill" data-module="experience">Experience</button>
+        </div>
+      </div>
+
+      <div id="versionsList">
+
+        <!-- v2.4.0 -->
+        <article class="rn-version" id="v2-4-0" data-search-blob="">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v2.4.0</span>
+            <span class="rn-version-name">MIRA arrives</span>
+            <span class="rn-badge-current">Current</span>
+            <span class="rn-version-date">14 JUL 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>MIRA: one agent, every module</h5><span class="rn-item-mod">Platform</span><p>MIRA is Lexlegis's agentic skill layer. It routes each query to the right legal domain and returns a precise response, or a finished document, across Ask, Interact and Draft in one workflow.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Conflict checks could miss related entities</h5><span class="rn-item-mod">MIRA</span><p>MIRA's conflict-check skill occasionally omitted subsidiary entities that shared a registered address with the party being checked.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Prompt bar lost focus after attaching a file</h5><span class="rn-item-mod">MIRA</span><p>On Safari, MIRA's prompt bar dropped keyboard focus after attaching a file, requiring a second click to keep typing.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v2.3.0 -->
+        <article class="rn-version" id="v2-3-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v2.3.0</span>
+            <span class="rn-version-name">Teams &amp; Matters</span>
+            <span class="rn-version-date">10 JUL 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">6</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Teams &amp; Matters</h5><span class="rn-item-mod">Platform</span><p>Create teams for your practice groups and matters inside each one. Ask, Interact and Draft scope automatically to whichever matter you're in.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Matter workspaces with operational depth</h5><span class="rn-item-mod">Platform</span><p>Each matter opens into a dashboard of documents, team, tasks, hours and contacts, plus structured fields for client, practice area, court and stage.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Matter documents, indexed for AI</h5><span class="rn-item-mod">Platform</span><p>A dedicated documents view per matter with folders, an "Indexed" status tag, and a Reindex All action.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Tasks, time and contacts per matter</h5><span class="rn-item-mod">Platform</span><p>Track matter-specific tasks, log billable and non-billable hours, and link client and opposing-counsel contacts.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Admin controls for teams</h5><span class="rn-item-mod">Platform</span><p>Team admins can manage permissions, view token usage, and attach plans to specific users.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Query specific sections of a response</h5><span class="rn-item-mod">Platform</span><p>Select any part of a response and ask a follow-up on exactly that selection.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">3</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Matter selection didn't always persist</h5><span class="rn-item-mod">Platform</span><p>Reloading the page occasionally reverted the active matter back to "My Private Space" instead of keeping the one you had open.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Logged hours rounded too aggressively</h5><span class="rn-item-mod">Platform</span><p>Time entries logged against a matter rounded to the nearest hour instead of the nearest quarter-hour.</p></div></div>
+              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Large uploads failed without an error</h5><span class="rn-item-mod">Platform</span><p>Uploading a file over 40MB to a matter's document library failed silently instead of showing an error message.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v2.2.0 -->
+        <article class="rn-version" id="v2-2-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v2.2.0</span>
+            <span class="rn-version-name">Library, reimagined</span>
+            <span class="rn-version-date">3 JUL 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="library"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Playbooks: your negotiation standards, on file</h5><span class="rn-item-mod">Library</span><p>A new Library content type. Capture acceptable terms and off-limits positions once, and apply them to every review.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="library"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>A Library that thinks like your firm</h5><span class="rn-item-mod">Library</span><p>The flat sidebar list is gone. The Library opens into a dashboard with type cards, live count badges and a 30-day audit trail.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="library"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Clause group counts lagged behind edits</h5><span class="rn-item-mod">Library</span><p>Deleting a clause didn't immediately update its clause group's item count on the dashboard.</p></div></div>
+              <div class="rn-item" data-mod="library"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Re-indexing could stall at 99%</h5><span class="rn-item-mod">Library</span><p>Knowledge files over 200 pages occasionally got stuck showing 99% indexed with no way to retry short of re-uploading.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v2.1.0 -->
+        <article class="rn-version" id="v2-1-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v2.1.0</span>
+            <span class="rn-version-name">A dashboard that starts your day</span>
+            <span class="rn-version-date">1 JUL 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Sign-in, redesigned around you</h5><span class="rn-item-mod">Experience</span><p>Apple SSO joins Google and Microsoft, OTPs arrive on WhatsApp, and credentials are remembered for 30 days.</p></div></div>
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>A dashboard that starts your day</h5><span class="rn-item-mod">Experience</span><p>A Quick Jump bar puts every tool one keystroke away, with recent activity and a live-weather greeting.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>WhatsApp OTPs sometimes arrived late</h5><span class="rn-item-mod">Experience</span><p>Some OTPs arrived after the 60-second entry window had already expired, forcing an extra resend.</p></div></div>
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Dashboard weather showed the wrong units</h5><span class="rn-item-mod">Experience</span><p>The greeting's weather widget displayed Fahrenheit for Indian cities instead of Celsius.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v2.0.0 -->
+        <article class="rn-version" id="v2-0-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v2.0.0</span>
+            <span class="rn-version-name">Lexlegis.ai V2</span>
+            <span class="rn-version-date">28 JUN 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Feedback, shortcuts and control, everywhere</h5><span class="rn-item-mod">Experience</span><p>Feedback lives in the header and footer, with in-place screenshot capture. Notifications, keyboard shortcuts and a sound toggle round it out.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Account settings, rebuilt as three clear tabs</h5><span class="rn-item-mod">Experience</span><p>Personal, Teams and Organisation each get their own dashboard, including a usage card tracking AI calls and tokens over 30 days.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Feedback screenshots could capture the wrong page</h5><span class="rn-item-mod">Experience</span><p>After a client-side navigation, the feedback tool sometimes captured the previous page instead of the current one.</p></div></div>
+              <div class="rn-item" data-mod="experience"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Shortcut panel overlapped the footer</h5><span class="rn-item-mod">Experience</span><p>On 13-inch laptop screens, the keyboard-shortcut reference panel overlapped the footer bar.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v1.9.0 -->
+        <article class="rn-version" id="v1-9-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v1.9.0</span>
+            <span class="rn-version-name">Ask gets sharper</span>
+            <span class="rn-version-date">26 JUN 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Improve Prompt, right in the query bar</h5><span class="rn-item-mod">Ask</span><p>An inline button refines your question before you submit it &mdash; the separate rephrase pop-up is gone.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Find the right source, faster</h5><span class="rn-item-mod">Ask</span><p>A redesigned source picker adds an Organization Knowledge Base plus sub-categories for tax and corporate law.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Tax filters didn't distinguish pre- and post-GST</h5><span class="rn-item-mod">Ask</span><p>The source picker's Indirect Tax filter returned results from both regimes regardless of which one was selected.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v1.8.0 -->
+        <article class="rn-version" id="v1-8-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v1.8.0</span>
+            <span class="rn-version-name">Research is a conversation</span>
+            <span class="rn-version-date">22 JUN 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Responses you can listen to</h5><span class="rn-item-mod">Ask</span><p>A Listen option adds text-to-speech playback alongside Copy, Download and Print.</p></div></div>
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Keep asking, without restarting</h5><span class="rn-item-mod">Ask</span><p>Follow-up questions now carry context forward across Ask, Interact and Draft in one thread.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Every citation, one click away</h5><span class="rn-item-mod">Ask</span><p>Hover a citation to preview the excerpt, then click through to the statute, case law or document.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Citation preview briefly showed stale text</h5><span class="rn-item-mod">Ask</span><p>Hovering a new citation right after another sometimes showed the previous excerpt for a moment before updating.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v1.7.0 -->
+        <article class="rn-version" id="v1-7-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v1.7.0</span>
+            <span class="rn-version-name">Interact, unified</span>
+            <span class="rn-version-date">10 JUN 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="interact"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Hands-free review, sources you can act on</h5><span class="rn-item-mod">Interact</span><p>Listen plays back AI-generated responses, and the Sources panel now opens or downloads the original document.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">3</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="interact"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>One chat, not five steps</h5><span class="rn-item-mod">Interact</span><p>The old step-by-step configuration is gone. Attach documents and just ask what you need.</p></div></div>
+              <div class="rn-item" data-mod="interact"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Pull from the whole matter</h5><span class="rn-item-mod">Interact</span><p>Attach every document inside a matter at once instead of one file at a time.</p></div></div>
+              <div class="rn-item" data-mod="interact"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Open the exact page, instantly</h5><span class="rn-item-mod">Interact</span><p>Click any reference and the source document opens at the exact page, passage highlighted.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="interact"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Page jump landed one page early</h5><span class="rn-item-mod">Interact</span><p>On documents with a cover page, jumping to a cited page from the Sources panel opened the page before it.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- v1.6.0 -->
+        <article class="rn-version" id="v1-6-0">
+          <div class="rn-version-head">
+            <span class="rn-version-num">v1.6.0</span>
+            <span class="rn-version-name">Draft, described not configured</span>
+            <span class="rn-version-date">2 JUN 2026</span>
+          </div>
+
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">3</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Pick the document type, get a tailored draft</h5><span class="rn-item-mod">Draft</span><p>Choose Opinion, Plaint, Agreement, Affidavit and more &mdash; the AI shapes structure and tone to the type.</p></div></div>
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Research Before Drafting</h5><span class="rn-item-mod">Draft</span><p>Ground every draft in statutes, case law and your firm's knowledge base before a paragraph is written.</p></div></div>
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Full transparency on every draft</h5><span class="rn-item-mod">Draft</span><p>See draft status, generation time and AI token usage for every document.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="enhance">
+            <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Describe it, get a draft</h5><span class="rn-item-mod">Draft</span><p>Basic and Advanced modes are gone. Describe what you want in natural language instead.</p></div></div>
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>A real editor, finally</h5><span class="rn-item-mod">Draft</span><p>Heading styles, hyperlink and attachment insertion, search and zoom controls upgrade the editor.</p></div></div>
+            </div>
+          </div>
+
+          <div class="rn-cat" data-cat="fix">
+            <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">2</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Editor zoom reset on autosave</h5><span class="rn-item-mod">Draft</span><p>The editor's zoom level reset to 100% every time a draft autosaved, losing your reading position.</p></div></div>
+              <div class="rn-item" data-mod="draft"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Extra Large drafts could time out silently</h5><span class="rn-item-mod">Draft</span><p>Choosing the largest output length occasionally timed out without offering a retry.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- EARLIER RELEASES (compact) -->
+      <section class="rn-earlier" id="earlier">
+        <h3>Earlier releases</h3>
+        <p class="sub">September 2025 &ndash; May 2026, condensed. Full detail available on request.</p>
+
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.5.0</span><span class="rn-compact-date">28 MAY 2026</span><span class="rn-compact-title">Multi-factor authentication for every account<span class="rn-item-mod">Experience</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.5.1</span><span class="rn-compact-date">29 MAY 2026</span><span class="rn-compact-title">Fix: enabling MFA didn't revoke previously issued long-lived sessions<span class="rn-item-mod">Experience</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.4.0</span><span class="rn-compact-date">15 APR 2026</span><span class="rn-compact-title">Retrieval sped up roughly 2x across Ask, Interact and Draft<span class="rn-item-mod">Platform</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.4.1</span><span class="rn-compact-date">17 APR 2026</span><span class="rn-compact-title">Fix: Ask occasionally returned a stale cached answer for a rephrased query<span class="rn-item-mod">Ask</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.3.0</span><span class="rn-compact-date">20 MAR 2026</span><span class="rn-compact-title">Deeper case-law coverage across tribunals and High Courts<span class="rn-item-mod">Ask</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.3.1</span><span class="rn-compact-date">24 MAR 2026</span><span class="rn-compact-title">Fix: pre-2015 tribunal citations sometimes linked to the wrong bench order<span class="rn-item-mod">Ask</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.2.0</span><span class="rn-compact-date">12 FEB 2026</span><span class="rn-compact-title">Copy, Download and Print added to every response<span class="rn-item-mod">Ask</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.2.1</span><span class="rn-compact-date">14 FEB 2026</span><span class="rn-compact-title">Fix: Print produced a blank first page when a response contained a table<span class="rn-item-mod">Ask</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.1.0</span><span class="rn-compact-date">22 JAN 2026</span><span class="rn-compact-title">Team dashboard and billing arrive in account settings<span class="rn-item-mod">Experience</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.1.1</span><span class="rn-compact-date">26 JAN 2026</span><span class="rn-compact-title">Fix: invoice PDFs displayed the previous billing cycle's due date<span class="rn-item-mod">Experience</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.0.2</span><span class="rn-compact-date">11 DEC 2025</span><span class="rn-compact-title">Question sets for structured document review<span class="rn-item-mod">Interact</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.0.3</span><span class="rn-compact-date">16 DEC 2025</span><span class="rn-compact-title">Fix: deleting a question set left orphaned results in past review runs<span class="rn-item-mod">Interact</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.0.1</span><span class="rn-compact-date">16 OCT 2025</span><span class="rn-compact-title">The Library arrives: Files, Prompts, Question Sets, Templates, Clauses<span class="rn-item-mod">Library</span></span></div>
+        <div class="rn-compact-row"><span class="rn-compact-v">v1.0.0</span><span class="rn-compact-date">18 SEP 2025</span><span class="rn-compact-title">Lexlegis.ai goes live &mdash; Ask, Interact and Draft<span class="rn-item-mod">Platform</span></span></div>
+      </section>
+
+      <div class="rn-empty" id="emptyState">
+        <div class="glyph">No matches</div>
+        <p>Try a different search term, or clear the module and type filters.</p>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script>
+  // ---- theme toggle ----
+  const themeToggle = document.getElementById('themeToggle');
+  themeToggle.addEventListener('click', () => document.body.classList.toggle('dark'));
+
+  // ---- help dropdown ----
+  const helpBtn = document.getElementById('helpBtn');
+  const helpDropdown = document.getElementById('helpDropdown');
+  helpBtn.addEventListener('click', (e) => { e.stopPropagation(); helpDropdown.classList.toggle('open'); });
+  document.addEventListener('click', (e) => { if (!helpDropdown.contains(e.target) && e.target !== helpBtn) helpDropdown.classList.remove('open'); });
+
+  // ---- sidebar jump + scrollspy ----
+  const navItems = Array.from(document.querySelectorAll('.nav-item[data-jump]'));
+  navItems.forEach(item => {
+    item.addEventListener('click', () => {
+      const target = document.getElementById(item.dataset.jump);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  const overviewNav = document.querySelector('.nav-item.active');
+  const jumpTargets = navItems.map(i => document.getElementById(i.dataset.jump)).filter(Boolean);
+  const spy = new IntersectionObserver((records) => {
+    records.forEach(r => {
+      if (!r.isIntersecting) return;
+      navItems.forEach(i => i.classList.remove('active'));
+      overviewNav.classList.remove('active');
+      const match = navItems.find(i => i.dataset.jump === r.target.id);
+      if (match) match.classList.add('active'); else overviewNav.classList.add('active');
+    });
+  }, { rootMargin: '-120px 0px -70% 0px', threshold: 0 });
+  jumpTargets.forEach(t => spy.observe(t));
+
+  // ---- filtering: type tabs + module pills + search ----
+  const versions = Array.from(document.querySelectorAll('.rn-version'));
+  const earlierSection = document.getElementById('earlier');
+  const emptyState = document.getElementById('emptyState');
+  const state = { type: 'all', module: 'all', q: '' };
+
+  document.getElementById('typeTabs').addEventListener('click', (e) => {
+    const btn = e.target.closest('.rn-tab');
+    if (!btn) return;
+    document.querySelectorAll('.rn-tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    state.type = btn.dataset.filter;
+    applyFilters();
+  });
+
+  document.getElementById('moduleFilters').addEventListener('click', (e) => {
+    const btn = e.target.closest('.rn-mod-pill');
+    if (!btn) return;
+    document.querySelectorAll('.rn-mod-pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    state.module = btn.dataset.module;
+    applyFilters();
+  });
+
+  const searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', () => { state.q = searchInput.value.trim().toLowerCase(); applyFilters(); });
+
+  function applyFilters() {
+    let anyVisible = false;
+    versions.forEach(v => {
+      const cats = Array.from(v.querySelectorAll('.rn-cat'));
+      let versionHasMatch = false;
+      cats.forEach(cat => {
+        const catType = cat.dataset.cat;
+        const typeOk = state.type === 'all' || state.type === catType;
+        let catHasMatch = false;
+        cat.querySelectorAll('.rn-item').forEach(item => {
+          const modOk = state.module === 'all' || item.dataset.mod === state.module;
+          const text = item.textContent.toLowerCase();
+          const qOk = !state.q || text.includes(state.q) || v.querySelector('.rn-version-num').textContent.toLowerCase().includes(state.q);
+          const show = typeOk && modOk && qOk;
+          item.classList.toggle('hidden-item', !show);
+          if (show) { item.style.display = ''; catHasMatch = true; } else { item.style.display = 'none'; }
+        });
+        cat.style.display = catHasMatch ? '' : 'none';
+        if (catHasMatch) versionHasMatch = true;
+      });
+      v.style.display = versionHasMatch ? '' : 'none';
+      if (versionHasMatch) anyVisible = true;
+    });
+
+    const earlierMatches = state.type === 'all' && state.module === 'all' &&
+      (!state.q || earlierSection.textContent.toLowerCase().includes(state.q));
+    earlierSection.style.display = earlierMatches ? '' : 'none';
+    if (earlierMatches) anyVisible = true;
+
+    emptyState.classList.toggle('visible', !anyVisible);
+  }
+</script>
+
+</body>
+</html>
