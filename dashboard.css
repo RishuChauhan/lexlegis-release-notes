@@ -1,0 +1,306 @@
+/* ============================================================
+   Lexlegis.ai — Dashboard (home) page
+   Reuses the app shell (tokens, sidebar, topbar, footer, dark mode)
+   from release-notes.css. This file only styles dashboard content.
+   ============================================================ */
+
+.app-content.dash { max-width: 1500px; }
+
+/* "New" badge on the Release Notes item in the help dropdown */
+.help-dropdown a .hd-new {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: .56rem;
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--violet-deep);
+  background: var(--violet-tint);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+/* ---------------------------------------------------------- */
+/* Hero greeting                                               */
+/* ---------------------------------------------------------- */
+.dash-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg, var(--hero-a), var(--hero-b) 55%, var(--hero-c));
+  border-radius: var(--radius-lg);
+  padding: 34px 200px 34px 40px;
+  color: #fff;
+  margin-bottom: 22px;
+}
+.dash-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: .72rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  margin-bottom: 16px;
+}
+.weather-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 50rem;
+  padding: 4px 11px;
+  color: rgba(255,255,255,.9);
+  letter-spacing: .02em;
+  text-transform: none;
+  font-family: var(--body);
+  font-size: .78rem;
+}
+.weather-pill svg { width: 15px; height: 15px; }
+.dash-hero h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  margin: 0 0 14px;
+}
+.dash-hero h1 .name { color: var(--gold); }
+.dash-hero p {
+  margin: 0;
+  max-width: 62ch;
+  color: rgba(255,255,255,.8);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+.dash-hero .my-dash-btn {
+  position: absolute;
+  top: 34px;
+  right: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 50rem;
+  padding: 10px 20px;
+  color: #fff;
+  font-family: var(--display);
+  font-size: 1.02rem;
+  background: rgba(255,255,255,.04);
+}
+.dash-hero .my-dash-btn:hover { background: rgba(255,255,255,.12); }
+.dash-cloud {
+  position: absolute;
+  right: 34px;
+  bottom: -30px;
+  width: 220px;
+  color: rgba(255,255,255,.06);
+  pointer-events: none;
+}
+.dash-cloud svg { width: 100%; height: auto; }
+
+/* ---------------------------------------------------------- */
+/* Context tabs                                                */
+/* ---------------------------------------------------------- */
+.dash-tabs {
+  display: inline-flex;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 50rem;
+  padding: 4px;
+  gap: 2px;
+  margin-bottom: 22px;
+}
+.dash-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 50rem;
+  font-size: .88rem;
+  color: var(--dim);
+}
+.dash-tab .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--dim-2); }
+.dash-tab.active { background: var(--bone, #F1EDFF); color: var(--ink); font-weight: 500; }
+.dash-tab.active .dot { background: var(--gold); }
+.dash-tab:not(.active):hover { color: var(--ink-2); }
+
+/* ---------------------------------------------------------- */
+/* Welcome / announcement banner                               */
+/* ---------------------------------------------------------- */
+.dash-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+  background: linear-gradient(100deg, #FBF6EA, #FAF2E1);
+  border: 1px solid #EEE1C2;
+  border-radius: var(--radius-lg);
+  padding: 20px 26px;
+  margin-bottom: 22px;
+}
+.dash-welcome-text { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.new-pill {
+  font-family: var(--mono);
+  font-size: .64rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #6B5426;
+  background: var(--gold-dim);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.dash-welcome-body h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.35rem;
+  margin: 0 0 3px;
+  color: var(--ink);
+}
+.dash-welcome-body h3 .accent { color: #B08A3E; font-style: italic; }
+.dash-welcome-body p { margin: 0; font-size: .92rem; color: #7A6C52; }
+.read-more-btn {
+  background: var(--violet-deep);
+  color: #fff;
+  font-size: .84rem;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.read-more-btn:hover { background: var(--violet); }
+
+/* ---------------------------------------------------------- */
+/* Take a tour                                                 */
+/* ---------------------------------------------------------- */
+.dash-tour {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+.dash-tour a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: .86rem;
+  color: var(--dim);
+}
+.dash-tour a:hover { color: var(--violet-deep); }
+.dash-tour svg { width: 15px; height: 15px; }
+
+/* ---------------------------------------------------------- */
+/* Section cards (Quick jump, Your matters)                    */
+/* ---------------------------------------------------------- */
+.dash-panel {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 22px;
+}
+.dash-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.dash-section-head h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin: 0;
+  color: var(--ink);
+}
+.dash-section-head .aside { font-size: .84rem; color: var(--dim); }
+.dash-section-head a.aside:hover { color: var(--violet-deep); }
+
+/* Quick jump */
+.quick-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.qj-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 18px 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: .92rem;
+  font-weight: 500;
+  color: var(--ink-2);
+  background: var(--card-bg);
+}
+.qj-card:hover { border-color: var(--violet); background: var(--violet-tint); }
+.qj-ic {
+  width: 34px; height: 34px;
+  border-radius: 9px;
+  background: var(--violet-tint);
+  color: var(--violet-deep);
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.qj-ic svg { width: 18px; height: 18px; }
+
+/* Your matters */
+.matters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+.matter-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px 16px;
+  background: var(--card-bg);
+  transition: border-color .15s, box-shadow .15s;
+}
+.matter-card:hover { border-color: var(--violet); box-shadow: var(--shadow-card); }
+.matter-card .open-badge {
+  display: inline-block;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: #fff;
+  background: var(--blue);
+  padding: 3px 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.matter-card h4 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.18rem;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+.matter-card .m-meta { font-size: .82rem; color: var(--dim); margin-bottom: 14px; }
+.matter-card .m-meta b { color: var(--ink-2); font-weight: 500; }
+.matter-card .m-stats {
+  display: flex;
+  gap: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-soft);
+}
+.matter-card .m-stat { display: flex; flex-direction: column; gap: 1px; }
+.matter-card .m-stat .n { font-family: var(--display); font-size: 1.25rem; color: var(--ink); line-height: 1; }
+.matter-card .m-stat .l {
+  font-family: var(--mono);
+  font-size: .62rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--dim-2);
+}
+
+/* ---------------------------------------------------------- */
+/* Responsive                                                  */
+/* ---------------------------------------------------------- */
+@media (max-width: 720px) {
+  .dash-hero { padding: 28px 24px; }
+  .dash-hero .my-dash-btn { position: static; display: inline-flex; margin-top: 18px; }
+  .dash-cloud { display: none; }
+  .dash-welcome { flex-direction: column; align-items: flex-start; }
+}

@@ -16,39 +16,75 @@
 
 <div class="app-shell">
 
-  <!-- SIDEBAR -->
+  <!-- SIDEBAR (frozen app navigation) -->
   <aside class="app-sidebar">
     <div class="sidebar-brand">
-      <img src="assets/favicon-mark.png" alt="" />
-      <span>Lexlegis.ai</span>
+      <a class="brand-lockup" href="#">
+        <img src="assets/favicon-mark.png" alt="Lexlegis.ai" />
+        <span class="wordmark">Lexlegis.ai</span>
+      </a>
+      <button class="sidebar-collapse" type="button" aria-label="Collapse sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
     </div>
 
     <nav class="nav-group">
-      <div class="nav-group-label">Release Notes</div>
-      <a class="nav-item active" href="#overview"><span class="ic">&#9635;</span> Overview</a>
+      <a class="nav-item active" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Dashboard</span></span>
+      </a>
     </nav>
 
     <nav class="nav-group">
-      <div class="nav-group-label">2026</div>
-      <a class="nav-item" data-jump="v2-4-0"><span class="ic">&#10022;</span> v2.4.0 <span class="nav-date">14 Jul</span></a>
-      <a class="nav-item" data-jump="v2-3-0"><span class="ic">&#10022;</span> v2.3.0 <span class="nav-date">10 Jul</span></a>
-      <a class="nav-item" data-jump="v2-2-0"><span class="ic">&#10022;</span> v2.2.0 <span class="nav-date">3 Jul</span></a>
-      <a class="nav-item" data-jump="v2-1-0"><span class="ic">&#10022;</span> v2.1.0 <span class="nav-date">1 Jul</span></a>
-      <a class="nav-item" data-jump="v2-0-0"><span class="ic">&#10022;</span> v2.0.0 <span class="nav-date">28 Jun</span></a>
-      <a class="nav-item" data-jump="v1-9-0"><span class="ic">&#10022;</span> v1.9.0 <span class="nav-date">26 Jun</span></a>
-      <a class="nav-item" data-jump="v1-8-0"><span class="ic">&#10022;</span> v1.8.0 <span class="nav-date">22 Jun</span></a>
-      <a class="nav-item" data-jump="v1-7-0"><span class="ic">&#10022;</span> v1.7.0 <span class="nav-date">10 Jun</span></a>
-      <a class="nav-item" data-jump="v1-6-0"><span class="ic">&#10022;</span> v1.6.0 <span class="nav-date">2 Jun</span></a>
+      <div class="nav-group-label">AI Tools</div>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Ask</span><span class="nav-sep">&middot;</span><span class="nav-desc">Legal research</span></span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Interact</span><span class="nav-sep">&middot;</span><span class="nav-desc">With documents</span></span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Draft</span><span class="nav-sep">&middot;</span><span class="nav-desc">Rapidly and reliably</span></span>
+      </a>
+    </nav>
+
+    <nav class="nav-group" id="miraGroup">
+      <button class="nav-section" type="button" aria-expanded="true" data-toggle="miraGroup">
+        <span class="label-wrap">MIRA <span class="beta-tag">Beta</span></span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4 18 18M18 6l-2.6 2.6M8.6 15.4 6 18"/></svg></span>
+        <span class="nav-label"><span class="nav-name">MIRA</span><span class="nav-sep">&middot;</span><span class="nav-desc">AI Agent</span></span>
+      </a>
+      <a class="nav-item locked" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4c1 7 3 11 7 11s6-4 7-11c-2 .8-4 1.2-7 1.2S7 4.8 5 4Z"/><circle cx="9.6" cy="8.6" r="1"/><circle cx="14.4" cy="8.6" r="1"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Devil's Advocate</span></span>
+        <span class="lock-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+      </a>
     </nav>
 
     <nav class="nav-group">
-      <div class="nav-group-label">Earlier</div>
-      <a class="nav-item" data-jump="earlier"><span class="ic">&#9676;</span> Sep 2025 &ndash; May 2026</a>
+      <button class="nav-section" type="button" aria-expanded="false">
+        <span class="label-wrap">Lex Search</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
     </nav>
-
-    <div class="sidebar-foot">
-      <a href="#subscribe-note">Subscribe to releases</a>
-    </div>
+    <nav class="nav-group">
+      <button class="nav-section" type="button" aria-expanded="false">
+        <span class="label-wrap">Library</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    </nav>
+    <nav class="nav-group">
+      <button class="nav-section" type="button" aria-expanded="false">
+        <span class="label-wrap">Matter Management</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    </nav>
   </aside>
 
   <!-- MAIN -->
@@ -56,17 +92,30 @@
 
     <header class="app-topbar">
       <div class="topbar-left">
-        <span class="back-link">&lsaquo; Back</span>
-        <span class="topbar-title">Release Notes</span>
+        <button class="matter-selector" type="button">
+          <span class="matter-avatar">M</span>
+          <span class="matter-text">
+            <span class="m-name">My 1st Matter</span>
+            <span class="m-space">My Private Space</span>
+          </span>
+          <span class="m-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></svg></span>
+        </button>
+        <button class="topbar-tree" type="button" aria-label="Matter hierarchy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v3M6 16v-2h12v2"/></svg>
+        </button>
       </div>
       <div class="topbar-right">
-        <button class="whats-new-btn" type="button" title="You're on the latest">
-          <span class="dot"></span> v2.4.0
+        <a href="#" class="btn-feedback">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>
+          Feedback
+        </a>
+        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/></svg>
         </button>
-        <a href="#" class="btn-feedback">Feedback</a>
-        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">&#9681;</button>
         <div class="help-wrap">
-          <button class="icon-btn" id="helpBtn" aria-label="Help">?</button>
+          <button class="icon-btn" id="helpBtn" aria-label="Help">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.4 2.4 0 1 1 3.6 2.2c-.8.5-1.2 1-1.2 1.9"/><circle cx="12" cy="16.6" r=".7" fill="currentColor" stroke="none"/></svg>
+          </button>
           <div class="help-dropdown" id="helpDropdown">
             <a href="#"><span class="ic">&#8853;</span> Tour the application</a>
             <a href="#"><span class="ic">&#9776;</span> Help Guide</a>
@@ -75,7 +124,9 @@
             <a href="#"><span class="ic">&#9993;</span> Feedback / Support</a>
           </div>
         </div>
-        <button class="icon-btn" aria-label="Notifications">&#128276;</button>
+        <button class="icon-btn" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5H4.5S6 13 6 9Z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        </button>
         <div class="avatar">RC</div>
       </div>
     </header>
@@ -102,13 +153,19 @@
         <button class="rn-tab" data-filter="fix"><span class="tab-dot"></span>Bug fixes</button>
       </div>
 
-      <div class="rn-stats-grid">
-        <div class="rn-stat-card"><h4>Current version</h4><div class="n">v2.4.0</div><p>Shipped 14 Jul 2026 &middot; MIRA</p></div>
-        <div class="rn-stat-card"><h4>Releases this year</h4><div class="n">17</div><p>Since v1.0.0 in Sep 2025</p></div>
-        <div class="rn-stat-card"><h4>New features</h4><div class="n">24</div><p>Shipped across all modules</p></div>
-        <div class="rn-stat-card"><h4>Improvements</h4><div class="n">15</div><p>Refinements to existing tools</p></div>
-        <div class="rn-stat-card"><h4>Bug fixes</h4><div class="n">19</div><p>Confirmed and shipped fixes</p></div>
-        <div class="rn-stat-card" id="subscribe-note"><h4>Stay current</h4><div class="n">&#9993;</div><p>One email per release, straight from this page.</p></div>
+      <div class="rn-summary-row">
+        <div class="rn-summary-card">
+          <div class="n">v2.4.0</div>
+          <div class="lbl"><h4>Current version</h4><span>Shipped 14 Jul 2026 &middot; MIRA</span></div>
+        </div>
+        <div class="rn-subscribe-card" id="subscribe-note">
+          <p>Get release notes in your inbox<span>One email per release. No noise.</span></p>
+          <form class="rn-subscribe-form" id="subscribeForm">
+            <input type="email" placeholder="you@yourfirm.com" aria-label="Email address" required />
+            <button type="submit">Subscribe</button>
+            <span class="rn-subscribe-note" hidden>&#10003; Subscribed</span>
+          </form>
+        </div>
       </div>
 
       <div class="rn-toolbar">
@@ -122,45 +179,102 @@
           <button class="rn-mod-pill" data-module="ask">Ask</button>
           <button class="rn-mod-pill" data-module="interact">Interact</button>
           <button class="rn-mod-pill" data-module="draft">Draft</button>
+          <button class="rn-mod-pill" data-module="mira">MIRA</button>
           <button class="rn-mod-pill" data-module="library">Library</button>
           <button class="rn-mod-pill" data-module="experience">Experience</button>
         </div>
       </div>
 
+      <div class="rn-body">
+        <aside class="rn-timeline" aria-label="Jump to version">
+          <div class="rn-timeline-label">2026</div>
+          <div class="rn-timeline-group" id="timelineList">
+            <a class="rn-timeline-item" data-jump="v2-4-0">v2.4.0 <span class="d">14 Jul</span></a>
+            <a class="rn-timeline-item" data-jump="v2-3-0">v2.3.0 <span class="d">10 Jul</span></a>
+            <a class="rn-timeline-item" data-jump="v2-2-0">v2.2.0 <span class="d">3 Jul</span></a>
+            <a class="rn-timeline-item" data-jump="v2-1-0">v2.1.0 <span class="d">1 Jul</span></a>
+            <a class="rn-timeline-item" data-jump="v2-0-0">v2.0.0 <span class="d">28 Jun</span></a>
+            <a class="rn-timeline-item" data-jump="v1-9-0">v1.9.0 <span class="d">26 Jun</span></a>
+            <a class="rn-timeline-item" data-jump="v1-8-0">v1.8.0 <span class="d">22 Jun</span></a>
+            <a class="rn-timeline-item" data-jump="v1-7-0">v1.7.0 <span class="d">10 Jun</span></a>
+            <a class="rn-timeline-item" data-jump="v1-6-0">v1.6.0 <span class="d">2 Jun</span></a>
+          </div>
+          <div class="rn-timeline-label">Earlier</div>
+          <div class="rn-timeline-group">
+            <a class="rn-timeline-item" data-jump="earlier">Sep '25&ndash;May '26</a>
+          </div>
+        </aside>
+
+        <div class="rn-feed">
       <div id="versionsList">
+
+        <!-- ============================================================
+             ADDING A NEW RELEASE (from the Changelog Google Sheet)
+             ============================================================
+             1. Copy the block below, paste it as the FIRST child of
+                #versionsList (newest release on top).
+             2. Move the "Current" badge (<span class="rn-badge-current">)
+                and id="…" onto the newest version; remove them from the
+                previous one. Update the hero + summary card version too.
+             3. Add a matching row to the .rn-timeline list above and,
+                optionally, a story <template id="story-vX-Y-Z"> near the
+                other templates so the header opens a blog-style popup.
+             4. data-cat = feat | enhance | fix ; data-mod = platform |
+                ask | interact | draft | mira | library | experience
+                (these map to the Type / Module columns in the sheet).
+
+        <article class="rn-version" id="vX-Y-Z">
+          <button type="button" class="rn-version-head" data-story="vX-Y-Z">
+            <span class="rn-version-num">vX.Y.Z</span>
+            <span class="rn-version-name">Release name</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+            <span class="rn-version-date">DD MON 2026</span>
+          </button>
+          <div class="rn-cat" data-cat="feat">
+            <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
+            <div class="rn-items">
+              <div class="rn-item" data-mod="ask"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Title from sheet</h5><span class="rn-item-mod">Ask</span><p>External (customer-facing) summary from the sheet.</p></div></div>
+            </div>
+          </div>
+        </article>
+        ============================================================ -->
 
         <!-- v2.4.0 -->
         <article class="rn-version" id="v2-4-0" data-search-blob="">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v2-4-0">
             <span class="rn-version-num">v2.4.0</span>
             <span class="rn-version-name">MIRA arrives</span>
             <span class="rn-badge-current">Current</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">14 JUL 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
             <div class="rn-items">
-              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>MIRA: one agent, every module</h5><span class="rn-item-mod">Platform</span><p>MIRA is Lexlegis's agentic skill layer. It routes each query to the right legal domain and returns a precise response, or a finished document, across Ask, Interact and Draft in one workflow.</p></div></div>
+              <div class="rn-item" data-mod="mira"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>MIRA: one agent, every module</h5><span class="rn-item-mod">MIRA</span><p>MIRA is Lexlegis's agentic skill layer. It routes each query to the right legal domain and returns a precise response, or a finished document, across Ask, Interact and Draft in one workflow.</p></div></div>
             </div>
           </div>
 
           <div class="rn-cat" data-cat="fix">
             <div class="rn-cat-head"><span class="rn-cat-chip fix">Bug fixes</span><span class="rn-cat-count">2</span></div>
             <div class="rn-items">
-              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Conflict checks could miss related entities</h5><span class="rn-item-mod">MIRA</span><p>MIRA's conflict-check skill occasionally omitted subsidiary entities that shared a registered address with the party being checked.</p></div></div>
-              <div class="rn-item" data-mod="platform"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Prompt bar lost focus after attaching a file</h5><span class="rn-item-mod">MIRA</span><p>On Safari, MIRA's prompt bar dropped keyboard focus after attaching a file, requiring a second click to keep typing.</p></div></div>
+              <div class="rn-item" data-mod="mira"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Conflict checks could miss related entities</h5><span class="rn-item-mod">MIRA</span><p>MIRA's conflict-check skill occasionally omitted subsidiary entities that shared a registered address with the party being checked.</p></div></div>
+              <div class="rn-item" data-mod="mira"><span class="rn-item-bullet"></span><div class="rn-item-body"><h5>Prompt bar lost focus after attaching a file</h5><span class="rn-item-mod">MIRA</span><p>On Safari, MIRA's prompt bar dropped keyboard focus after attaching a file, requiring a second click to keep typing.</p></div></div>
             </div>
           </div>
         </article>
 
         <!-- v2.3.0 -->
         <article class="rn-version" id="v2-3-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v2-3-0">
             <span class="rn-version-num">v2.3.0</span>
             <span class="rn-version-name">Teams &amp; Matters</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">10 JUL 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">6</span></div>
@@ -186,11 +300,13 @@
 
         <!-- v2.2.0 -->
         <article class="rn-version" id="v2-2-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v2-2-0">
             <span class="rn-version-num">v2.2.0</span>
             <span class="rn-version-name">Library, reimagined</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">3 JUL 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
@@ -217,11 +333,13 @@
 
         <!-- v2.1.0 -->
         <article class="rn-version" id="v2-1-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v2-1-0">
             <span class="rn-version-num">v2.1.0</span>
             <span class="rn-version-name">A dashboard that starts your day</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">1 JUL 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="enhance">
             <div class="rn-cat-head"><span class="rn-cat-chip enhance">Improvements</span><span class="rn-cat-count">2</span></div>
@@ -242,11 +360,13 @@
 
         <!-- v2.0.0 -->
         <article class="rn-version" id="v2-0-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v2-0-0">
             <span class="rn-version-num">v2.0.0</span>
             <span class="rn-version-name">Lexlegis.ai V2</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">28 JUN 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
@@ -273,11 +393,13 @@
 
         <!-- v1.9.0 -->
         <article class="rn-version" id="v1-9-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v1-9-0">
             <span class="rn-version-num">v1.9.0</span>
             <span class="rn-version-name">Ask gets sharper</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">26 JUN 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
@@ -303,11 +425,13 @@
 
         <!-- v1.8.0 -->
         <article class="rn-version" id="v1-8-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v1-8-0">
             <span class="rn-version-num">v1.8.0</span>
             <span class="rn-version-name">Research is a conversation</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">22 JUN 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">2</span></div>
@@ -334,11 +458,13 @@
 
         <!-- v1.7.0 -->
         <article class="rn-version" id="v1-7-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v1-7-0">
             <span class="rn-version-num">v1.7.0</span>
             <span class="rn-version-name">Interact, unified</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">10 JUN 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">1</span></div>
@@ -366,11 +492,13 @@
 
         <!-- v1.6.0 -->
         <article class="rn-version" id="v1-6-0">
-          <div class="rn-version-head">
+          <button type="button" class="rn-version-head" data-story="v1-6-0">
             <span class="rn-version-num">v1.6.0</span>
             <span class="rn-version-name">Draft, described not configured</span>
+            <span class="rn-read-hint">Read the release note &rarr;</span>
+
             <span class="rn-version-date">2 JUN 2026</span>
-          </div>
+          </button>
 
           <div class="rn-cat" data-cat="feat">
             <div class="rn-cat-head"><span class="rn-cat-chip feat">New features</span><span class="rn-cat-count">3</span></div>
@@ -426,9 +554,213 @@
         <p>Try a different search term, or clear the module and type filters.</p>
       </div>
 
+        </div><!-- /rn-feed -->
+      </div><!-- /rn-body -->
+
     </main>
+
+    <!-- FOOTER STATUS BAR (mirrors the app's bottom bar) -->
+    <footer class="app-statusbar">
+      <div class="status-crumb">
+        <span class="cr">Lexlegis</span><span class="sep">&rsaquo;</span>
+        <span class="cr">Lexlegis.ai</span><span class="sep">&rsaquo;</span>
+        <span class="cr">My Private Space</span><span class="sep">&rsaquo;</span>
+        <span class="cr">My 1st Matter</span><span class="sep">&rsaquo;</span>
+        <span class="cr strong">Plan: Enterprise</span>
+      </div>
+      <div class="status-links">
+        <span class="ver">MIRA v: 20260723-102250</span>
+        <span class="ver">v20260530:1404</span>
+        <a href="#">Feedback</a>
+        <a href="#">Help</a>
+        <a href="#">Shortcuts</a>
+        <a href="#" class="with-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16 9a3 3 0 0 1 0 6"/></svg> Sound</a>
+        <a href="#" class="with-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v8"/><path d="M7 6.3a8 8 0 1 0 10 0"/></svg> Sign out</a>
+      </div>
+    </footer>
+
   </div>
 </div>
+
+<!-- RELEASE STORY DIALOG -->
+<dialog class="rn-dialog" id="storyDialog" aria-label="Release note">
+  <div class="rn-dialog-scroll" id="storyContent"></div>
+</dialog>
+
+<template id="story-v2-4-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v2.4.0 &middot; 14 JUL 2026 &middot; PLATFORM</div>
+    <h2>MIRA arrives</h2>
+    <p class="sub">One agent, every module.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">MIRA</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-line w80"></div>
+        <div class="rn-mock-chip">Run a conflict check on Acme Corporation &rarr;</div>
+        <div class="rn-mock-line w40"></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>MIRA is the biggest structural change to the platform since launch. Instead of choosing between Ask, Interact and Draft, you describe the task and MIRA routes it to the right legal expertise, then hands back a precise answer or a finished document.</p>
+    <p>Under the hood it's skills-based routing: a tax question reaches tax expertise, a conflict check reaches the conflict-check skill, every time, without you picking a tool first.</p>
+  </div>
+</template>
+
+<template id="story-v2-3-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v2.3.0 &middot; 10 JUL 2026 &middot; PLATFORM</div>
+    <h2>Teams &amp; Matters</h2>
+    <p class="sub">Work, organised the way your firm actually works.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Matter dashboard</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-chip">GST Audit &amp; ITC Review</div>
+        <div class="rn-mock-grid"><div class="rn-mock-block"></div><div class="rn-mock-block"></div><div class="rn-mock-block"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>Teams mirror your practice groups &mdash; Litigation, Gen Corp, IP &mdash; and matters live inside them. Every matter carries its own documents, tasks, time entries and contacts, and Ask, Interact and Draft scope to it automatically.</p>
+    <p>This release also shipped the admin layer that makes Teams usable at firm scale: per-user permissions, token usage visibility, and plan assignment.</p>
+  </div>
+</template>
+
+<template id="story-v2-2-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v2.2.0 &middot; 3 JUL 2026 &middot; LIBRARY</div>
+    <h2>Library, reimagined</h2>
+    <p class="sub">Your firm's collective memory, finally organised.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Library</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-chip">Playbooks</div>
+        <div class="rn-mock-grid"><div class="rn-mock-block"></div><div class="rn-mock-block"></div><div class="rn-mock-block"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>The flat sidebar list is gone. The Library now opens into a dashboard with type cards, live count badges and a 30-day audit trail &mdash; and a new content type, Playbooks, for capturing your firm's negotiation standards once and applying them every time.</p>
+  </div>
+</template>
+
+<template id="story-v2-1-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v2.1.0 &middot; 1 JUL 2026 &middot; EXPERIENCE</div>
+    <h2>A dashboard that starts your day</h2>
+    <p class="sub">Sign-in and the home screen, redesigned around you.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Dashboard</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-chip">Good morning &middot; 31&deg;C Mumbai</div>
+        <div class="rn-mock-grid"><div class="rn-mock-block"></div><div class="rn-mock-block"></div><div class="rn-mock-block"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>Apple SSO joins Google and Microsoft, OTPs arrive on WhatsApp, and credentials are remembered for 30 days. The dashboard that follows sign-in got the same attention: a Quick Jump bar, recent activity, and a live-weather greeting.</p>
+  </div>
+</template>
+
+<template id="story-v2-0-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v2.0.0 &middot; 28 JUN 2026 &middot; EXPERIENCE</div>
+    <h2>Lexlegis.ai V2</h2>
+    <p class="sub">Feedback, shortcuts and account settings, rebuilt.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Settings</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-chip">Personal &middot; Teams &middot; Organisation</div>
+        <div class="rn-mock-line w60"></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>V2 is the release that made the platform feel like a product you live in day to day, not just a set of AI tools. Feedback now lives in the header with in-place screenshot capture, and account settings became three clear tabs instead of one long page.</p>
+  </div>
+</template>
+
+<template id="story-v1-9-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v1.9.0 &middot; 26 JUN 2026 &middot; ASK</div>
+    <h2>Ask gets sharper</h2>
+    <p class="sub">Finding the right source, and refining the question.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Sources</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-chip">Direct Tax &middot; IT Act 2025</div>
+        <div class="rn-mock-grid"><div class="rn-mock-block"></div><div class="rn-mock-block"></div><div class="rn-mock-block"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>A redesigned source picker adds an Organization Knowledge Base plus sub-categories for tax and corporate law, and an inline Improve Prompt button replaces the old separate rephrase pop-up.</p>
+  </div>
+</template>
+
+<template id="story-v1-8-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v1.8.0 &middot; 22 JUN 2026 &middot; ASK</div>
+    <h2>Research is a conversation</h2>
+    <p class="sub">Citations, playback, and follow-ups that carry over.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Thread</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-line w60"></div>
+        <div class="rn-mock-chip">Follow-up &rarr;</div>
+        <div class="rn-mock-line w80"></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>Follow-up questions now carry context forward across Ask, Interact and Draft in one thread. Hover a citation to preview the excerpt before clicking through, or switch on Listen for hands-free review.</p>
+  </div>
+</template>
+
+<template id="story-v1-7-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v1.7.0 &middot; 10 JUN 2026 &middot; INTERACT</div>
+    <h2>Interact, unified</h2>
+    <p class="sub">One chat, not five configuration steps.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Sources</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-line w80"></div>
+        <div class="rn-mock-chip">p. 14 &middot; Clause 8.2 &middot; highlighted</div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>The old step-by-step configuration &mdash; selecting documents, prompt sets, interaction mode, answer style &mdash; is gone. Attach documents and just ask. Click any reference and the source opens at the exact page, passage highlighted.</p>
+  </div>
+</template>
+
+<template id="story-v1-6-0">
+  <div class="rn-dialog-hero">
+    <button class="rn-dialog-close" aria-label="Close">&#10005;</button>
+    <div class="rn-dialog-eyebrow">v1.6.0 &middot; 2 JUN 2026 &middot; DRAFT</div>
+    <h2>Draft, described not configured</h2>
+    <p class="sub">Research-backed drafting arrives.</p>
+    <div class="rn-mock">
+      <div class="rn-mock-bar"><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-dot"></span><span class="rn-mock-tag">Research before drafting</span></div>
+      <div class="rn-mock-body">
+        <div class="rn-mock-chip">India &middot; Direct Taxes</div>
+        <div class="rn-mock-line w90"></div>
+      </div>
+    </div>
+  </div>
+  <div class="rn-dialog-body">
+    <p>Basic and Advanced modes are gone &mdash; describe what you want to draft in natural language instead. Turn on Research Before Drafting and every draft comes back grounded in statutes, case law and your firm's knowledge base, citations attached.</p>
+  </div>
+</template>
 
 <script>
   // ---- theme toggle ----
@@ -441,26 +773,70 @@
   helpBtn.addEventListener('click', (e) => { e.stopPropagation(); helpDropdown.classList.toggle('open'); });
   document.addEventListener('click', (e) => { if (!helpDropdown.contains(e.target) && e.target !== helpBtn) helpDropdown.classList.remove('open'); });
 
-  // ---- sidebar jump + scrollspy ----
-  const navItems = Array.from(document.querySelectorAll('.nav-item[data-jump]'));
-  navItems.forEach(item => {
+  // ---- collapsible sidebar sections (MIRA / Lex Search / Library / Matter Management) ----
+  document.querySelectorAll('.nav-section').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      btn.closest('.nav-group').classList.toggle('collapsed', expanded);
+    });
+  });
+
+  // ---- in-page timeline: jump + scrollspy ----
+  const timelineItems = Array.from(document.querySelectorAll('.rn-timeline-item[data-jump]'));
+  timelineItems.forEach(item => {
     item.addEventListener('click', () => {
       const target = document.getElementById(item.dataset.jump);
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
-  const overviewNav = document.querySelector('.nav-item.active');
-  const jumpTargets = navItems.map(i => document.getElementById(i.dataset.jump)).filter(Boolean);
+  const jumpTargets = timelineItems.map(i => document.getElementById(i.dataset.jump)).filter(Boolean);
   const spy = new IntersectionObserver((records) => {
     records.forEach(r => {
       if (!r.isIntersecting) return;
-      navItems.forEach(i => i.classList.remove('active'));
-      overviewNav.classList.remove('active');
-      const match = navItems.find(i => i.dataset.jump === r.target.id);
-      if (match) match.classList.add('active'); else overviewNav.classList.add('active');
+      timelineItems.forEach(i => i.classList.remove('active'));
+      const match = timelineItems.find(i => i.dataset.jump === r.target.id);
+      if (match) match.classList.add('active');
     });
   }, { rootMargin: '-120px 0px -70% 0px', threshold: 0 });
   jumpTargets.forEach(t => spy.observe(t));
+
+  // ---- release story dialog ----
+  const storyDialog = document.getElementById('storyDialog');
+  const storyContent = document.getElementById('storyContent');
+  document.querySelectorAll('.rn-version-head[data-story]').forEach(head => {
+    head.addEventListener('click', () => {
+      const id = head.dataset.story;
+      const tpl = document.getElementById('story-' + id);
+      if (!tpl) return;
+      storyContent.innerHTML = '';
+      storyContent.appendChild(tpl.content.cloneNode(true));
+
+      // recap: clone this version's feature/improvement/fix lists straight from the card
+      const article = document.getElementById(id);
+      if (article) {
+        const label = document.createElement('div');
+        label.className = 'rn-dialog-recap-label';
+        label.textContent = 'Everything in this release';
+        const body = storyContent.querySelector('.rn-dialog-body');
+        body.appendChild(label);
+        article.querySelectorAll('.rn-cat').forEach(cat => body.appendChild(cat.cloneNode(true)));
+      }
+
+      storyDialog.showModal();
+      storyContent.querySelector('.rn-dialog-close').addEventListener('click', () => storyDialog.close());
+    });
+  });
+  storyDialog.addEventListener('click', (e) => { if (e.target === storyDialog) storyDialog.close(); });
+
+  // ---- subscribe form ----
+  const subscribeForm = document.getElementById('subscribeForm');
+  subscribeForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    subscribeForm.querySelector('input').style.display = 'none';
+    subscribeForm.querySelector('button').style.display = 'none';
+    subscribeForm.querySelector('.rn-subscribe-note').hidden = false;
+  });
 
   // ---- filtering: type tabs + module pills + search ----
   const versions = Array.from(document.querySelectorAll('.rn-version'));

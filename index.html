@@ -2,11 +2,299 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="refresh" content="0; url=release-notes.html" />
-<link rel="canonical" href="https://app.lexlegis.ai/release-notes" />
-<title>Release Notes | Lexlegis.ai</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard | Lexlegis.ai</title>
+<meta name="description" content="Lexlegis.ai dashboard — your matters, tools and what's new across Ask, Interact, Draft, MIRA, the Library and Matter Management." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="release-notes.css" />
+<link rel="stylesheet" href="dashboard.css" />
+<link rel="icon" type="image/png" href="assets/favicon-mark.png" />
 </head>
 <body>
-<p><a href="release-notes.html">Continue to Release Notes</a></p>
+
+<div class="app-shell">
+
+  <!-- SIDEBAR (frozen app navigation) -->
+  <aside class="app-sidebar">
+    <div class="sidebar-brand">
+      <a class="brand-lockup" href="index.html">
+        <img src="assets/favicon-mark.png" alt="Lexlegis.ai" />
+        <span class="wordmark">Lexlegis.ai</span>
+      </a>
+      <button class="sidebar-collapse" type="button" aria-label="Collapse sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
+    </div>
+
+    <nav class="nav-group">
+      <a class="nav-item active" href="index.html">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Dashboard</span></span>
+      </a>
+    </nav>
+
+    <nav class="nav-group">
+      <div class="nav-group-label">AI Tools</div>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Ask</span><span class="nav-sep">&middot;</span><span class="nav-desc">Legal research</span></span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Interact</span><span class="nav-sep">&middot;</span><span class="nav-desc">With documents</span></span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Draft</span><span class="nav-sep">&middot;</span><span class="nav-desc">Rapidly and reliably</span></span>
+      </a>
+    </nav>
+
+    <nav class="nav-group" id="miraGroup">
+      <button class="nav-section" type="button" aria-expanded="true">
+        <span class="label-wrap">MIRA <span class="beta-tag">Beta</span></span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+      <a class="nav-item" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4 18 18M18 6l-2.6 2.6M8.6 15.4 6 18"/></svg></span>
+        <span class="nav-label"><span class="nav-name">MIRA</span><span class="nav-sep">&middot;</span><span class="nav-desc">AI Agent</span></span>
+      </a>
+      <a class="nav-item locked" href="#">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4c1 7 3 11 7 11s6-4 7-11c-2 .8-4 1.2-7 1.2S7 4.8 5 4Z"/><circle cx="9.6" cy="8.6" r="1"/><circle cx="14.4" cy="8.6" r="1"/></svg></span>
+        <span class="nav-label"><span class="nav-name">Devil's Advocate</span></span>
+        <span class="lock-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+      </a>
+    </nav>
+
+    <nav class="nav-group">
+      <button class="nav-section" type="button" aria-expanded="false">
+        <span class="label-wrap">Lex Search</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    </nav>
+    <nav class="nav-group">
+      <button class="nav-section" type="button" aria-expanded="false">
+        <span class="label-wrap">Library</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    </nav>
+    <nav class="nav-group">
+      <button class="nav-section" type="button" aria-expanded="false">
+        <span class="label-wrap">Matter Management</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="app-main">
+
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button class="matter-selector" type="button">
+          <span class="matter-avatar">M</span>
+          <span class="matter-text">
+            <span class="m-name">My 1st Matter</span>
+            <span class="m-space">My Private Space</span>
+          </span>
+          <span class="m-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></svg></span>
+        </button>
+        <button class="topbar-tree" type="button" aria-label="Matter hierarchy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v3M6 16v-2h12v2"/></svg>
+        </button>
+      </div>
+      <div class="topbar-right">
+        <a href="#" class="btn-feedback">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>
+          Feedback
+        </a>
+        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <div class="help-wrap">
+          <button class="icon-btn" id="helpBtn" aria-label="Help" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.4 2.4 0 1 1 3.6 2.2c-.8.5-1.2 1-1.2 1.9"/><circle cx="12" cy="16.6" r=".7" fill="currentColor" stroke="none"/></svg>
+          </button>
+          <div class="help-dropdown" id="helpDropdown">
+            <a href="#"><span class="ic">&#8853;</span> Tour the application</a>
+            <a href="#"><span class="ic">&#9776;</span> Help Guide</a>
+            <hr />
+            <a href="release-notes.html"><span class="ic">&#10022;</span> Release Notes <span class="hd-new">New</span></a>
+            <a href="#"><span class="ic">&#9993;</span> Feedback / Support</a>
+          </div>
+        </div>
+        <button class="icon-btn" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5H4.5S6 13 6 9Z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        </button>
+        <div class="avatar">RC</div>
+      </div>
+    </header>
+
+    <main class="app-content dash">
+
+      <!-- HERO GREETING -->
+      <section class="dash-hero">
+        <div class="dash-hero-eyebrow">
+          &mdash; Today &middot; Friday, July 24
+          <span class="weather-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8 5.5 5.5 0 0 1 10.5 1.6A3.4 3.4 0 0 1 17 15H7Z"/><path d="M8 19l-1 2M12 19l-1 2M16 19l-1 2"/></svg>
+            27&deg; &middot; Thunderstorm
+          </span>
+        </div>
+        <h1>Good morning, <span class="name">Rishu.</span></h1>
+        <p>You're working inside Lexlegis.ai. Three matters need attention before noon, four research memos are in progress, and MIRA drafted overnight.</p>
+        <a href="#" class="my-dash-btn">My Dashboard</a>
+        <div class="dash-cloud">
+          <svg viewBox="0 0 120 80" fill="currentColor"><path d="M30 62a20 20 0 0 1 2-40 28 28 0 0 1 53 8 17 17 0 0 1-3 32H30Z"/></svg>
+        </div>
+      </section>
+
+      <!-- CONTEXT TABS -->
+      <div class="dash-tabs">
+        <button class="dash-tab active"><span class="dot"></span> My Dashboard</button>
+        <button class="dash-tab"><span class="dot"></span> My Private Space</button>
+        <button class="dash-tab"><span class="dot"></span> Org Dashboard</button>
+      </div>
+
+      <!-- WELCOME / V2 ANNOUNCEMENT -->
+      <div class="dash-welcome">
+        <div class="dash-welcome-text">
+          <span class="new-pill">New</span>
+          <div class="dash-welcome-body">
+            <h3>Welcome to <span class="accent">V2 of Lexlegis.ai</span></h3>
+            <p>We've rebuilt Lexlegis from the ground up &mdash; faster, sharper and easier to work in.</p>
+          </div>
+        </div>
+        <a href="release-notes.html" class="read-more-btn">Read more</a>
+      </div>
+
+      <!-- TAKE A TOUR -->
+      <div class="dash-tour">
+        <a href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="7.8" r=".7" fill="currentColor" stroke="none"/></svg>
+          Take a tour
+        </a>
+      </div>
+
+      <!-- QUICK JUMP -->
+      <section class="dash-panel">
+        <div class="dash-section-head">
+          <h2>Quick jump</h2>
+          <span class="aside">Your enabled tools</span>
+        </div>
+        <div class="quick-jump">
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg></span> Ask</a>
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5Z"/></svg></span> Interact</a>
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span> Draft</a>
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4 18 18M18 6l-2.6 2.6M8.6 15.4 6 18"/></svg></span> MIRA</a>
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2.2 4.8-4.8 2.2 2.2-4.8 4.8-2.2Z"/></svg></span> Lex Search</a>
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 5h5v14H5zM12 5h5v14h-5z"/></svg></span> Library</a>
+          <a class="qj-card" href="#"><span class="qj-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6M15 3v6M7 9h10v3a5 5 0 0 1-10 0V9ZM12 17v4"/></svg></span> Integrations</a>
+        </div>
+      </section>
+
+      <!-- YOUR MATTERS -->
+      <section class="dash-panel">
+        <div class="dash-section-head">
+          <h2>Your matters</h2>
+          <a href="#" class="aside">All matters &rarr;</a>
+        </div>
+        <div class="matters-grid">
+          <div class="matter-card">
+            <span class="open-badge">Open</span>
+            <h4>GST Audit &amp; ITC Review</h4>
+            <div class="m-meta"><b>Meridian Textiles Pvt Ltd</b> &middot; Indirect Tax</div>
+            <div class="m-stats">
+              <div class="m-stat"><span class="n">12</span><span class="l">Docs</span></div>
+              <div class="m-stat"><span class="n">6</span><span class="l">Tasks</span></div>
+              <div class="m-stat"><span class="n">18.5</span><span class="l">Hours</span></div>
+            </div>
+          </div>
+          <div class="matter-card">
+            <span class="open-badge">Open</span>
+            <h4>Sharma v. Union of India</h4>
+            <div class="m-meta"><b>Rohit Sharma</b> &middot; Writ Petition &middot; Delhi HC</div>
+            <div class="m-stats">
+              <div class="m-stat"><span class="n">8</span><span class="l">Docs</span></div>
+              <div class="m-stat"><span class="n">4</span><span class="l">Tasks</span></div>
+              <div class="m-stat"><span class="n">11</span><span class="l">Hours</span></div>
+            </div>
+          </div>
+          <div class="matter-card">
+            <span class="open-badge">Open</span>
+            <h4>Project Aurora &mdash; M&amp;A</h4>
+            <div class="m-meta"><b>Northwind Capital</b> &middot; Due Diligence</div>
+            <div class="m-stats">
+              <div class="m-stat"><span class="n">21</span><span class="l">Docs</span></div>
+              <div class="m-stat"><span class="n">9</span><span class="l">Tasks</span></div>
+              <div class="m-stat"><span class="n">34</span><span class="l">Hours</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER STATUS BAR (mirrors the app's bottom bar) -->
+    <footer class="app-statusbar">
+      <div class="status-crumb">
+        <span class="cr">Lexlegis</span><span class="sep">&rsaquo;</span>
+        <span class="cr">Lexlegis.ai</span><span class="sep">&rsaquo;</span>
+        <span class="cr">My Private Space</span><span class="sep">&rsaquo;</span>
+        <span class="cr">My 1st Matter</span><span class="sep">&rsaquo;</span>
+        <span class="cr strong">Plan: Enterprise</span>
+      </div>
+      <div class="status-links">
+        <span class="ver">MIRA v: 20260723-102250</span>
+        <span class="ver">v20260530:1404</span>
+        <a href="#">Feedback</a>
+        <a href="#">Help</a>
+        <a href="#">Shortcuts</a>
+        <a href="#" class="with-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16 9a3 3 0 0 1 0 6"/></svg> Sound</a>
+        <a href="#" class="with-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v8"/><path d="M7 6.3a8 8 0 1 0 10 0"/></svg> Sign out</a>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+  // ---- theme toggle ----
+  document.getElementById('themeToggle').addEventListener('click', () => document.body.classList.toggle('dark'));
+
+  // ---- help dropdown ----
+  const helpBtn = document.getElementById('helpBtn');
+  const helpDropdown = document.getElementById('helpDropdown');
+  helpBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = helpDropdown.classList.toggle('open');
+    helpBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', (e) => {
+    if (!helpDropdown.contains(e.target) && e.target !== helpBtn) {
+      helpDropdown.classList.remove('open');
+      helpBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // ---- collapsible sidebar sections ----
+  document.querySelectorAll('.nav-section').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      btn.closest('.nav-group').classList.toggle('collapsed', expanded);
+    });
+  });
+
+  // ---- context tabs (visual only) ----
+  document.querySelectorAll('.dash-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.dash-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+</script>
+
 </body>
 </html>
